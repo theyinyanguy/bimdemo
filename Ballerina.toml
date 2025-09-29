@@ -1,0 +1,8 @@
+[package]
+org = "puneetmakwana"
+name = "bimdemo"
+version = "0.1.0"
+title = "BimDemo"
+
+[build-options]
+sticky = true
